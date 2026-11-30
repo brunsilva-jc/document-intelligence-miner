@@ -1,5 +1,12 @@
 # Document Intelligence Miner
 
+[![Demo ao vivo](https://img.shields.io/badge/demo-ao%20vivo-0f766e?style=for-the-badge)](https://portfolio-web-rho-vert.vercel.app/pt/demo)
+[![Live demo](https://img.shields.io/badge/live-demo%20(EN)-0f766e?style=for-the-badge)](https://portfolio-web-rho-vert.vercel.app/en/demo)
+
+> **Experimente:** a demo responde perguntas sobre a LGPD, o Marco Civil da Internet e o
+> Código de Defesa do Consumidor, citando o artigo usado como fonte. Roda nesta API, em
+> produção num VPS com Docker atrás de um proxy com TLS.
+
 API REST de **RAG (Retrieval-Augmented Generation)** sobre documentos: você envia
 PDFs ou textos, o sistema extrai o conteúdo, divide em blocos (*chunks*), gera
 *embeddings* e armazena tudo no PostgreSQL com **pgvector**. Depois, perguntas em
@@ -13,8 +20,8 @@ relevantes do seu acervo — com citação das fontes.
 > **retenção do acervo** e **observabilidade** (erro agregado + alerta de
 > custo), o que torna o projeto implantável fora da máquina
 > do desenvolvedor — veja
-> [`docs/DEPLOY.md`](docs/DEPLOY.md). Falta configurar a `OPENAI_API_KEY` para
-> usar `/ask` com um LLM real.
+> [`docs/DEPLOY.md`](docs/DEPLOY.md). Em produção desde novembro de 2026, com
+> `gpt-4o-mini` e `text-embedding-3-small` (veja a demo acima).
 
 ---
 
